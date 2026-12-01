@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:22:24.112585+00:00",
+  "updated": "2026-12-01T21:41:22.317017+00:00",
   "clubs": {
     "utd": {
       "name": "Manchester United",
@@ -1538,37 +1538,43 @@
   "rumors": {
     "utd": [
       {
-        "title": "Man Utd transfer news: United to release funds in January to help avoid relegation battle after disastrous start to season",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5hejdVbmtiLUwyUjNfVnRnUzhRM0tJOWhFanlhNDdIaUdHQVhuOTcxT0ZmSGRfdmVybFYzUVFiQzhTOHhpZUtXeW5ZQTdnWXoyZ3IxdDllUGhRcEQyRG9Gc2xwcC1pbkFHekE2a3FfcEdoUWdXU2J2eGRzQjg2SWFMTjk1aXd4cXJRT2hZQTVGSmdYcWtrRWlHdnpjeVRmNnNHTkxaM2EzTEl6d3lrZDdqZmxnVVRPa1lCcWNxRDRReXBhUGs4TmR3U0hXS2VMa3VoTk95ZE15bTl1THcxVzB0TTBzYVU5X2w0elI0V3Zrd1FMbm1HaFlNckpZeEk?oc=5",
-        "source": "Sky Sports",
-        "published": "Mon, 30 Nov 2026 15:47:14 GMT"
-      },
-      {
-        "title": "Transfer news LIVE: Nusa to Arsenal, Paz talks; Man Utd shock target, Chelsea, Liverpool latest",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMklmTUFEM3hWZkNBZWxDSDJJZnhBQnBWMTBqRTFNaElUTTdHTDhlMFpwQzFkakppNHVHSVdfNUdkZVA4MFd0d3FINnpCdXNwUnphbE1JN1Z3aDhLWjNycGx1Z2tRc0x4Um5qc2kycTNKSmxqa3ZxZGRKRUZWRnlWSjRVUXlzUTRFelFqNElwczVCMGVPa0haVzh5aTA0Vk1sSndvRTFGNXZVWG00UWhlY2tVSW55bl9jdHUwRUM1Z19qZU9xb1ZVbDBnQ18?oc=5",
-        "source": "London Evening Standard",
-        "published": "Mon, 30 Nov 2026 18:32:28 GMT"
-      },
-      {
         "title": "Transfer Rumors: Haaland’s Preferred Destination; Man Utd Slash Fernandes Asking Price",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMmEzNmRoQnAtZHB5clg1aUp6Q0hKeE9TZ0EtZHUtREl2YncwbG5ReURXRlR6TWNQbEx0RGdzRWNzNmFUcGM5T2ZLUjFWTWJTbkNCMEp4WlA5Q3dQNHQ2QjI5YUJ1Zzl1Vzh5U2tEdlF0bEdJMF9senQ5U2c1Tlp3UVBqc1RNUEtKODZMMG03dFdxS1IxSHoxX0tPaw?oc=5",
         "source": "Sports Illustrated",
         "published": "Tue, 01 Dec 2026 00:05:00 GMT"
       },
       {
-        "title": "Transfer rumors, news: Is Spurs' Richarlison the answer to Man United woes?",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNclVsXzNrZWJyaE5jdGY5NWYzbjV6QzBMVUx4ZUZ3M1hESlktdEs4U3RRZk9xOTZubDB6NUhpQWJRdkYwQ2NwNXdIbnRQaTZLOEV2NmpVOTNfWEg3RnlyWkNtQjY2TWNTelhPd3gxU2lORTZEUTZkaUd0NU5kYTJaM25mQ2lzS1RoLUdVcWRzc3NxU2tETE96MlFRM3RDUQ?oc=5",
-        "source": "ESPN",
-        "published": "Mon, 30 Nov 2026 09:03:00 GMT"
+        "title": "Man Utd transfer news: United to release funds in January to help avoid relegation battle after disastrous start to season",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk5hejdVbmtiLUwyUjNfVnRnUzhRM0tJOWhFanlhNDdIaUdHQVhuOTcxT0ZmSGRfdmVybFYzUVFiQzhTOHhpZUtXeW5ZQTdnWXoyZ3IxdDllUGhRcEQyRG9Gc2xwcC1pbkFHekE2a3FfcEdoUWdXU2J2eGRzQjg2SWFMTjk1aXd4cXJRT2hZQTVGSmdYcWtrRWlHdnpjeVRmNnNHTkxaM2EzTEl6d3lrZDdqZmxnVVRPa1lCcWNxRDRReXBhUGs4TmR3U0hXS2VMa3VoTk95ZE15bTl1THcxVzB0TTBzYVU5X2w0elI0V3Zrd1FMbm1HaFlNckpZeEk?oc=5",
+        "source": "Sky Sports",
+        "published": "Tue, 01 Dec 2026 08:26:22 GMT"
       },
       {
-        "title": "Mauricio Pochettino: Man United cannot spend their way out of trouble",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3RVRi0wMElmQWloelFlTzZkOHFOeWxXaGRrS2NXdjZzRllkT3M1T0ZDVnZMNG5CM3NZb0E2dlZFR0RZQVBGSElxcG5ybk9Bd3NrSkhKTUJUNXR0aGQ0RE1oU3ZRc1JUdGdNZTVlako1OVY4ZDZJUmxHWGFaVGx3dVhHZVlnWmJ2eWV6TU5DSHp0bTFuaGdXNjg1a0VXcE1aR3pXOGlmdDZiekFHNFE?oc=5",
-        "source": "ESPN",
-        "published": "Mon, 30 Nov 2026 15:27:00 GMT"
+        "title": "Man Utd walk away from transfer deal after Jason Wilcox exit",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQXFFMkVNc1dPWkdoVjU4aGo0Skc0bEFVU1BQRVc5clRwNjk4dVotNnBBSDk2aTJTNFRZa0s5cUNfQ2xsc0N1TWstZTRHRUhPQ2U4Sk80N19FUkhMT25mNkVjWEJJbklnU25Qd0NwZmlmTlNSNlp2R1RrT0pPMDV3VFpDVnUzOFHSAYwBQVVfeXFMTWpIM3VJMHc3TnJkNUREMzFTRXI0RzNfbTJzaXRySnZncTBRVlpsTmkzUWJGdHZtMzNIWmlGcEZ2aVdEd3dKM282eW9uN3N3MDRiS2FxdTNKbE9SNlZnU3kxa2dUN3VyX2dYdGVXUjg2YzM4cjJJRk5LTzh3dlV2UnphMmpPMm9DSmNmUFg?oc=5",
+        "source": "90 Minutes At A Time",
+        "published": "Tue, 01 Dec 2026 17:21:20 GMT"
+      },
+      {
+        "title": "Jason Wilcox leaves Man Utd amid horror downturn in results and Carrick sacking",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMzU5U0E3MzFVUlExY2twM1lTYl9ETUtfckpjM1V2WlVlOTExT1Q0ekdCZTBCcmRmSjY5ZS10MU1RSVhEakNfOEZGRWRKSFN4Y0p3LTFNYmJZWFRlVTdncnRjZ1BtaHFxRWpXRUdTN3c4U2V6V1ozS3VBUmk5Y3U0ZzE3a2lQMVExWVBjcG44SU1nSWJYQWs2Tg?oc=5",
+        "source": "The Sun",
+        "published": "Tue, 01 Dec 2026 12:12:00 GMT"
+      },
+      {
+        "title": "Security guards, transfer failures, fan abuse: inside Man Utd's sacking of Jason Wilcox",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYmdqZjZtZUNuLUxqNEdoZEI3UUNqcF9BZTJ0azNmbVZ5aTlGY1ZOTFdrcF8yVjNDcjc3aDJLYTI0NlF1MW1EcE0yQ3ZLQnVwb2o0d0JIejRucDFPc1FhRU4wN2ZSZzBjVGJocnp6elNCWjBfZGtPMkl0Nk4xcG9KRGxOTGFQcUt0SDNrQWt6ZjhJQVJuc0lEVQ?oc=5",
+        "source": "The Mirror",
+        "published": "Tue, 01 Dec 2026 17:24:14 GMT"
       }
     ],
     "rm": [
+      {
+        "title": "Trent Alexander-Arnold to Bayern Munich twist emerges after Liverpool transfer call",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUE4enp2Q3VrNTdPa1FjeUtRTTNEMndKUHhDM0VlMnVIX1Blc2k2LVB5NWlKWHVkNlNwckEtRUFlUUJuNERYUWlCcHRFYi1JVDJna3hSX3lCVVNkYXk0WW1EcDRyT05LM1FvclMycWxjSTBGYXFpdGVnLTk4aEZkWnVNSnNrMi1GdEItendfTGY0alZYSUF1OHJwVmtrYnRNUmtJWA?oc=5",
+        "source": "TEAMtalk",
+        "published": "Tue, 01 Dec 2026 17:41:38 GMT"
+      },
       {
         "title": "Transfer Rumors: Fernandes Wants Man Utd Exit; Real Madrid’s Olise Plan",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQblRjcFhDWTBLVDRVa2dadHVVcF91TTB1allheUQxNmxOUTdKaDJuSndFTnoyZzl4ZmVQdHBFeWNaRGZyV29seGlmVy1tOGkydmM3WTJCUnVHRk83VlZHNnR0bEJtVjk1aUsxUVlYUjVEZ21GRU5RdFNhdUd0em9DWmpnNEJmT3REMURVT1RqQWI?oc=5",
@@ -1582,62 +1588,62 @@
         "published": "Sun, 29 Nov 2026 20:33:00 GMT"
       },
       {
-        "title": "Transfer Rumors: Man Utd’s Three-Way Fight for Paz; Real Madrid Eye Mega Cherki Bid",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ1dsRmszaHdYSEtkVUtseHFGVUNhT1FQTk9UUXg3eklZTER5WmZCM01SVk9PU1Uya2RkUW44dHNWRTl2VzhEekRTLUctbWQ4b2E5SnpVWUNFdmFkOVNmd29sTzEwN0ZjOW9KcTYtUDRzT3BWcy1HRTd5YWlQa1lGZ0plRy1IamdNcjZWUGtiSQ?oc=5",
-        "source": "Sports Illustrated",
-        "published": "Sun, 29 Nov 2026 00:05:21 GMT"
+        "title": "Transfer news LIVE: AC Milan & Trabzonspor want van Dijk, Choupo-Moting Bayern return?",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWZxWnZqM3d6R3NtdDRBUEkwYWJIYS1FMHp1bnBaZFRoUUFncjNyT0tFNmtFeWh1TlpPQ2FpYm9SUUVBY1IzRUxGRHZOVTQzY1FTWW5WZXkwOVFHMV9MVmxpMXlqWmJxY21yU2xlVHB5bmlyd0pDN1ktN3o1TEh1enA0c1VnSngtYy0xX0hOdGRvc2tLV0pGNC1BblBHZjV6eVc2OUhiSF8wa19YY21tUEVULVMtZnpZLVh2U3YwMU11Sjl0Zk9yV2xHZ3diQQ?oc=5",
+        "source": "Transfermarkt",
+        "published": "Tue, 01 Dec 2026 05:23:37 GMT"
       },
       {
-        "title": "Real Madrid makes Alexis Mac Allister transfer plan amid Liverpool contract talks",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOHZsZGp4dVJwSVJneWhrY1pfVVpuMDdWNzZsWHBoc0V1TUVzWFdKcUQ0eDI5Y28tdENXd04tMXVMbWoxVnBqWFFFNGF1Z0Vadmw2aVoweHFLUk1jR2xwZG9NcXN1dE1vQ2s3bXZHa0lsek9BS0lQUXcxVUJEckZDRUltWWFwdWlsSTk0Sk5kaTZWdUNEbnNNOUc5MFlGcEHSAaQBQVVfeXFMTWV6T0ZEY1RPSlF1UTMzQkFOSXJnbld1aHNNVUFrOXVWa19ISUdUX2IxTk1adVVkaVN6aXdqUFdhSDdad3pxY0RJS0VfMW9wd2tkaUV3Q01fd3lKakRyclFITzd2eURLUV9LUDhlQ2NjdTh4eGx4NVRuSkZTUjMyUE84NEhOZkpCXzdWQ0czNGdnc3NITnFHWGhZQ3VJek03RDRwLWw?oc=5",
-        "source": "Liverpool.com",
-        "published": "Sat, 28 Nov 2026 23:19:08 GMT"
-      },
-      {
-        "title": "Arsenal face major transfer battle for midfielder as Real Madrid hold €80m advantage",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcVpGbi1yRVdNYklrVDQxam13TjNHSkQxN0ktNHgwU1lPUXRaMURVOWE4RTVneWw4SlBINVRuUnk1TGZDUGtrbzQ4ejVLOGtObDFfVnRpTVFvTmVSR1RVb0lFRmFLdTVtcDVKRVpXWVdfTFJkcVdUSFYwanJYY3ZVcTBwTGs2dmlqa2lncDNPYU1BT05pbU15eDNIeUpzRXhiRHp3dVVBRDRIZDNHYy1SSTZTR21STHh4bHh6ZFRxcjBEUDRG0gHKAUFVX3lxTE5fQVpQUFItSENUV0t4VGtUU2thX3NWc01aSDY2TnVLMUk0aS1aWjYtVjdqZE9GSGs3WFJfTFNjUzR3ZTgzMmNmSmg4SU5jOUlwUHp0eVVFVWMyWlFaMFFNSm91Yzh2SWUzZ3M1a0x4RnBpYno5WEpzZGY5NzFMWnJJcWwzbjJrWkR2ZEIwMFNUalhuTEdQNFM0U21YLW5aZ002RnpBYkpMTldjb0FUbExzT1d0TVdYU19XT251allPT1pQNmRXWjBGdVE?oc=5",
-        "source": "CaughtOffside",
-        "published": "Mon, 30 Nov 2026 19:00:00 GMT"
+        "title": "Nico Paz Future: Why Real Madrid And Manchester United Face A Difficult Transfer Battle",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTGtvQzFlNDJLTlY2UVFzeExmS2lnRXItQm1ZOUFiTExXMndDV0FUZno0c2VBQTVnS0VSQXNjeTlRYjZ5UktfcWo2cUNEbjBQaXd1OTNKaUF1WjFkZlcwa18xREt0WWhac25zZTk4Rm42SlJwN1R3MGhsdF9FMTJtcnc1anBZWWM?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Sun, 29 Nov 2026 12:00:22 GMT"
       }
     ],
     "fcb": [
       {
-        "title": "Bayern Munich could reconsider transfer policy amid injury crisis",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd2hvRUdncG43NGRaMmhfQ3hXcEk0MUUwaUl0ME9nX1RkNFFOMFZVZFM2UWplbDVHLU1XaUpNTURVcEFOTTFuYUFYcFlvemNXSTZ6YXh5a0Q0T1JHaERfMWxaM1U0R2RsRDR3RS0tVXlHYkJzOGdOUllGbVp6c3gyRVF2dVA0Z3h3bmF4eTM5Q0Y3VW1XV2lyak5FTV9OVHVSZzBkVTNIVTQwUFFqQXFRU1FSWGtBZFVaTXpnTEhlMFdGOEpISU91ZU45ZkVzOUlralpqaFFiNA?oc=5",
-        "source": "Bavarian Football Works",
-        "published": "Mon, 30 Nov 2026 18:45:00 GMT"
-      },
-      {
-        "title": "Max Eberl clarifies Bayern Munich’s January transfer stance after Konrad Laimer injury",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEFvcFA1VG5qUFZCZmNPdzRxNF9KbE84Qk04UG01N3dOcnBJb3k0MFNmVGE2NzQ0enQ0R3k5Nnh2RUdBMkNjZHVHTHlteDc3Vlg4cmphcGI2ZEJMT0xSdUEwb3JKNzdGelF6LWJidmtUUHBFWkx3dG9qc1oyWmNlT3E3NFQ0V1JOVERSS0dWUFlxQzQ?oc=5",
-        "source": "Yahoo Sports",
-        "published": "Tue, 01 Dec 2026 00:30:00 GMT"
+        "title": "Trent Alexander-Arnold to Bayern Munich twist emerges after Liverpool transfer call",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUE4enp2Q3VrNTdPa1FjeUtRTTNEMndKUHhDM0VlMnVIX1Blc2k2LVB5NWlKWHVkNlNwckEtRUFlUUJuNERYUWlCcHRFYi1JVDJna3hSX3lCVVNkYXk0WW1EcDRyT05LM1FvclMycWxjSTBGYXFpdGVnLTk4aEZkWnVNSnNrMi1GdEItendfTGY0alZYSUF1OHJwVmtrYnRNUmtJWA?oc=5",
+        "source": "TEAMtalk",
+        "published": "Tue, 01 Dec 2026 17:41:38 GMT"
       },
       {
         "title": "Transfer news LIVE: AC Milan & Trabzonspor want van Dijk, Choupo-Moting Bayern return?",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRWZxWnZqM3d6R3NtdDRBUEkwYWJIYS1FMHp1bnBaZFRoUUFncjNyT0tFNmtFeWh1TlpPQ2FpYm9SUUVBY1IzRUxGRHZOVTQzY1FTWW5WZXkwOVFHMV9MVmxpMXlqWmJxY21yU2xlVHB5bmlyd0pDN1ktN3o1TEh1enA0c1VnSngtYy0xX0hOdGRvc2tLV0pGNC1BblBHZjV6eVc2OUhiSF8wa19YY21tUEVULVMtZnpZLVh2U3YwMU11Sjl0Zk9yV2xHZ3diQQ?oc=5",
         "source": "Transfermarkt",
-        "published": "Mon, 30 Nov 2026 22:10:34 GMT"
+        "published": "Tue, 01 Dec 2026 05:23:37 GMT"
       },
       {
-        "title": "Eberl: Laimer injury does not mean Bayern Munich will sign in January",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50WVV3OXFXMUlER3BFOFpHNE1nTHdqT0tZMDFuV1dyd3ZqX2JHNHd2ZDVNZW5kcTdpSlVCc0Y5VjlZM3BjOUFuRE14cXd2ZGM?oc=5",
-        "source": "懂球帝",
-        "published": "Tue, 01 Dec 2026 00:47:00 GMT"
+        "title": "Bayern may turn to January transfers to address injury crisis",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPemZrbGo5S0p4aDlMWEIyd1cteVdxSXB2YmhnVzB0YWRfaEVNNVhUbW9DMXotVVRBWlhjam9NRHI4WkV0LXRKMFI0YkpjcERFa1N2M1hzaVZCRWhtU1pPTTZTQ3dzZG95b0VPa0VOZ3EtZTQxYWN3eVpEemMwRHgyNmN2X1MtdmtvZEZRMl9yMDRZd28?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Tue, 01 Dec 2026 18:30:00 GMT"
       },
       {
-        "title": "Bayern Munich chief answers the €100 million question",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdHBLVG5qaUZUdE9GZXRhWmpIdFdBSnE0eEpldE1ucXpSSjkyeDRUSnltSGpfRnhTZmJOdDk4OHRVUlRHakdqVm1uYlhhNEVvU2NrLTZ3SmlyYzU5TmFwdmlMbDlhRk9qQ0NOMEoyTVNBdVNHRWRQRzN4QWIycGo3Sy1zVk5IcUZDMkZ3d211Ynl1NEtIaDVBbGpRcEEzbDQxbWhuU3BHUi1CTE5ldEM3R01WNVJGMUtzM2Zua3d4TUpjZEh3MGl3TmRVeXZvdw?oc=5",
-        "source": "Bavarian Football Works",
-        "published": "Mon, 30 Nov 2026 23:15:00 GMT"
+        "title": "Liverpool transfer news as Jamal Musiala decision made and new centre-back scouted",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcFhMX2RCc3JmbjRxTDVYeW1fdmc1NGlyMkR1WjYyUlVjZDFScVFTajYxUHM4LWhNcHFWdDh2RE1vRUM5dGd4eU01eTNGSmpMS1R5YnA3RHhrbHp5MHI2VGZ5V2ZiVkF2dUpuc1BxazNyMVhFVnNlZUtxNnFpWklhYWJBYWhBR0E2d3dqZ3RWakJiSGd1R1B1b2xmcmhMWWJmMk15YzkyY9IBrAFBVV95cUxNcW5VeDNlSk45Y21uRHIzSG1xSmdrSVctMFJfM0VIRFdOaGN2azl1T0JUN2Z5ejNuUVpKdzl1LVRxU2JibUZkNXRiUnc4MVBHZDM2MUwyWGRDQ3EtMFhBb081bzE3X0ltWTJOZ0Z2OEhGV2duM0wxV3VzTW5tU2hzS1UyVTJhTkRLVnEycldWd3FZUGh2NmYtcXZMU19ZamNWSjRseTFSdktLNHRU?oc=5",
+        "source": "Liverpool.com",
+        "published": "Tue, 01 Dec 2026 05:41:30 GMT"
+      },
+      {
+        "title": "England goalkeeper tops Bayern Munich's transfer target list after Manuel Neuer announces retirement",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOE5USTJYcHU5aWJScmpsMnAyT0c2c1VaV0Q3d2hWMXZWRTN1U05BSmJzaklpcEZhQU9FdzZYeEtfSE9tcUFidzdMVy1RbUhNNFNtS3hpUlVJWG4xNTBsck4yM21mMkJFcGNHZ1hjUmNkUlkzTUUwX2hNSHFTZlQ4TjNKSHlZM0pSeXFhektGaDlvN3kxT295T2F1R0NrU3N4R1E?oc=5",
+        "source": "SPORTbible",
+        "published": "Sun, 29 Nov 2026 19:18:21 GMT"
       }
     ],
     "ars": [
       {
-        "title": "Transfer news LIVE: Nusa to Arsenal, Paz talks; Man Utd shock target, Chelsea, Liverpool latest",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMklmTUFEM3hWZkNBZWxDSDJJZnhBQnBWMTBqRTFNaElUTTdHTDhlMFpwQzFkakppNHVHSVdfNUdkZVA4MFd0d3FINnpCdXNwUnphbE1JN1Z3aDhLWjNycGx1Z2tRc0x4Um5qc2kycTNKSmxqa3ZxZGRKRUZWRnlWSjRVUXlzUTRFelFqNElwczVCMGVPa0haVzh5aTA0Vk1sSndvRTFGNXZVWG00UWhlY2tVSW55bl9jdHUwRUM1Z19qZU9xb1ZVbDBnQ18?oc=5",
-        "source": "London Evening Standard",
-        "published": "Mon, 30 Nov 2026 18:32:28 GMT"
+        "title": "Transfer Talk: Do Arsenal need to sign an 'X-factor' attacker in the January transfer window?",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUy1ueWc3ZUN0cW4tY0VWRldrNURfMDJ5OEFVR2MwSDF4UVV2amNOcXNFcDBYQzdVZzFUcFFBWGxTUzlqSnp1VGFnN3NseVU3YzEwVFlIV0FDekNyZERWMEhnNnV6bzV4ZUNxcEFXSmNlODJfbUluellxSnp2cE1hblF3V0lRV1pKVFo0cEIyamdrYlRHTFJMWTgydzM1RElFR0tuTDYzU0VvaXZ0bTFjUXhOQ0ZCMGRJQmdtNzhVazZCRGFrS281N3N0X2I0SFRMM1NhVm5R?oc=5",
+        "source": "Sky Sports",
+        "published": "Mon, 30 Nov 2026 17:04:12 GMT"
+      },
+      {
+        "title": "Arsenal sensation Max Dowman eyed up by at least half-a-dozen Championship clubs",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNM1R2aUF1VU1DN3RUZG9fWDA0bXRMYXZhTTB2RktEWTkyUkkyQlp6VGl4UU4xRWVmRDdJdUloamlRVHI0Unpjekw2RjVZcFJHbnFMMlVNVWREakFJN3RkMUpZczlYZy02WHBCUGcyV2FyeWxXZF9EYWd3MjRKT1RNOHJ3?oc=5",
+        "source": "talkSPORT",
+        "published": "Tue, 01 Dec 2026 10:33:53 GMT"
       },
       {
         "title": "Ian Wright urges Arsenal to take £83.5m ttransfer' risk' after Man City draw",
@@ -1646,22 +1652,16 @@
         "published": "Mon, 30 Nov 2026 09:38:00 GMT"
       },
       {
-        "title": "Arsenal chief Kroenke attends transfer summit at Hertfordshire base",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42UU5sRjk4eFQwdTJlTGJRZWM2OHR3UnllUWtRUGowS3ZhcnRfNGJnbnV1aVFQdUZVR0Nka1BSNjI1TGpYYmJVN2hidkFfSG5KSE1QRktVNGFpSUZqdTlRWjdqbW5fRVQ4?oc=5",
-        "source": "BBC",
-        "published": "Mon, 30 Nov 2026 18:19:18 GMT"
+        "title": "Transfer news LIVE: Nusa to Arsenal, Paz talks; Man Utd shock target, Chelsea, Liverpool latest",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMklmTUFEM3hWZkNBZWxDSDJJZnhBQnBWMTBqRTFNaElUTTdHTDhlMFpwQzFkakppNHVHSVdfNUdkZVA4MFd0d3FINnpCdXNwUnphbE1JN1Z3aDhLWjNycGx1Z2tRc0x4Um5qc2kycTNKSmxqa3ZxZGRKRUZWRnlWSjRVUXlzUTRFelFqNElwczVCMGVPa0haVzh5aTA0Vk1sSndvRTFGNXZVWG00UWhlY2tVSW55bl9jdHUwRUM1Z19qZU9xb1ZVbDBnQ18?oc=5",
+        "source": "London Evening Standard",
+        "published": "Mon, 30 Nov 2026 22:59:27 GMT"
       },
       {
-        "title": "Transfer Rumors: Rashford Offered Man Utd Escape Route; Arsenal Back in for Alvarez",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlJJb1REbEFkdEJJUlFtUG1OLXNfaE43NXljWGk4ZjQwdGQ0aU1RTjZzWVpqWWxaODN5WEpRUHh1THJWamVtdndjVS1LNkhBZXlqQ3A0UkJjNk5mZ2JrbThVZHQ0bnpaakptT1VTcGpyanlZYXVBZUluYS1NOUR5a0FjYVhsX2RjWHN2VGk4cw?oc=5",
-        "source": "Sports Illustrated",
-        "published": "Sat, 28 Nov 2026 00:05:00 GMT"
-      },
-      {
-        "title": "Key Pro Ref error emerges as Josh Kroenke schedules crucial Arsenal transfer meeting",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA2eTRyQlJ6bkE3THlWWlEwd2Y4M3g3LUxkWUNpYUlpNGpRNER5UVR3MEZRNS1JYXdpT1ZrSzVoTGpneWRGaHFGS2twbFowN3ZhVlFtMnVYNUUzcG9scUlseG5zZW5JdzJnRWpzR2d1X2I2VDlNLW1DYklKc0IxUdIBgwFBVV95cUxNaklxN2FRWVdHOXNJenF3M3B3dzFJSWJENFBLbk82MTdYWmtTUjhTVTlHNTRWR1ZXd1F2N3U4TzhCMFE0WWhOUzlod0tNM0NhQ2ZZN0JZUXBGMDdHR0xoWE91WUVvSldkbF82b0k0bWFVVldlWWIwMWQtY1NUQU9DSGU3SQ?oc=5",
-        "source": "Football London",
-        "published": "Mon, 30 Nov 2026 10:55:46 GMT"
+        "title": "January transfer window preview: What do Europe's big clubs need?",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcnNJU2JreFFPMkNsSkJsM1JGd2taeFAwUU0tcnRzTDVkYWJQc0YxdkY2UWFMRjNOeWFmVHlYY0pwSXRtQ1RjQjZpV28zV2RibjZKWXNkSVg1LVZPWXR4SzEybUJsQnBodkp4OTF0Q1gwOGNaY01LeGJicUtwTEVsRVptMHJGeHZOSEloc0VQeVZEaDh5UV92NV9QeDNybHhzRGc?oc=5",
+        "source": "ESPN",
+        "published": "Tue, 01 Dec 2026 10:41:00 GMT"
       }
     ]
   },
