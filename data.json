@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T14:19:34.055084+00:00",
+  "updated": "2026-12-10T05:08:13.599569+00:00",
   "clubs": {
     "utd": {
       "name": "Manchester United",
@@ -1538,68 +1538,37 @@
   "rumors": {
     "utd": [
       {
+        "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU9oUnZWc1FiNzZxcFdPRXpxT1Z3TXRaZW5OSGFDNkdGOU5qZjVjOGl5SlZ5S1pkX3FqZVR2bjdTMllWeGgyLVRMUVlXWS1EeVRzY09VaXZZcjJBbmFyTHNsaWoyNFpjWDJzR3hLdnRVdnNxLWJRci01ekJuRFVwbWNta25zTnRMRV9JODh0aHJLRWRDRC0wcS1ma01ndExqeDFacg?oc=5",
+        "source": "ESPN",
+        "published": "Wed, 09 Dec 2026 16:01:00 GMT"
+      },
+      {
         "title": "Transfer news LIVE: ‘Crazy’ Arsenal bid; Man Utd want Tottenham star; Chelsea, Liverpool latest",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUNqd096NGhwejkzWXg4TjB4LXozQ0hJSHk4dDZJSzU5Sm40OE9XRG1lN0t6Y2NGUlpVbW8xa2ZrdWU4amZPTEVoanBzdzhqSl9qcFpLSG1NZnpNTkRDeWYtSm01NlhkNUZzUml3NlhrSmF3eU9IQVFrZ0tKRFl3T0taTi16TjFtV3FwV05nQlIyalI2QndueWhKT3BfWldVMnBBX2hhTWluZGNkSFFNN29QRHZjRXVxQ3E2ZFExRkU?oc=5",
         "source": "London Evening Standard",
-        "published": "Wed, 09 Dec 2026 07:14:27 GMT"
+        "published": "Wed, 09 Dec 2026 08:48:56 GMT"
       },
       {
-        "title": "Transfer news LIVE: De Bruyne wants January exit, Man Utd & AC Milan eye Udogie",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNS014TVQxN0lOMkE4MFdZZkVTVGdNUGlLRFUyUHlfWmhKWmVyT1VYVVI2TENaWVdfSE1TU3F6Q2lUQW95dlhwUUhJQWhELUJsUzF4a3oySFpYZTJQejk5ODAtYVpobC1JbzJjQXYwdmpQc3ZUQjgzT041dmZnUjdWZUtZY1Rkdko3OG5PUnBURlRpRDdmRVpqZ1o5bHliNFFXVkVhT3hDc0dsc3dkMmdyV1Nya3JxUFo3eXNINDY1RkRSWjNs?oc=5",
-        "source": "Transfermarkt",
-        "published": "Wed, 09 Dec 2026 12:47:12 GMT"
-      },
-      {
-        "title": "Man Utd: Vivell leads charge for top left-back target as Amorim plots January hijack",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTFBYkJwM1hILWZtekF2MzdOdkwxQzJicElKTWVSSEszOVBSSUdVbnZTdnFWT2lLM2x4M1BZUFdQbGxXdW5ZSGZ1cjF3RVNaUEVxcjNoY1ZNRUlJZEpfS3RvbU9BNkFERnVScEVCaElJelRDYnZVa0FCNHBiS3NYbllnSlZLazgxSDc1VVliZFRVQUFjVThZeVhtYnhPbjlzYXBvdzQ3SzlMNjg1MHVj?oc=5",
-        "source": "TEAMtalk",
-        "published": "Wed, 09 Dec 2026 09:55:24 GMT"
-      },
-      {
-        "title": "Man Utd 1-1 RB Leipzig: Alarming defensive stats highlight Mauricio Pochettino's need for signings in January transfer window",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxORWNhbXVacGRVUmxYV1Q1S1ZHYWpRTjU0UXVhNEFsb0Z5S0tTYkN0eWdTN21DUmV4eTZsY0dyX3RIc0ducnl4SUZ1N3pkOEs4S2lUSUFUaFpnT0dabVdsZVozMFhxVl9jejI3VDY3a05YQk1wdDRWUGZGWklIa1pPYVE4ZlB5ZER3bUh3Y3VBUkE2UUhoUmRQQWcxZFNRc096dk93RE4waHkzT1hYZGdLSFhpREhKT19CQjFDcFBTaGNiR3J1dkdKLUtoUmVtTGxOaW9peU5kVGpIOGlEaGhIdHRfbHZ1SFVyRjBZS2FYTFZWUTBuTjNIRFpMcEpjTUlCV2c?oc=5",
+        "title": "Man Utd not expecting director of football to be in place for January transfer window - Paper Talk",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdDZYWFRnb2Ytcl9meXdXOUotbGE4a2E0cGZWT1VHa19JY2w3VXQtWUxFWEoyQzZZUk5JUG14aUVYd19zSlVhZkhVRlBNNlhfUGNkU1hLQWtnV2FmUlp1UkNRQXpUdC1OR0NaRGtBcFpIa2pmNGVBMGJneVpJRkxiam1EdXNYR0Z4TE9CcDhETlIxZzhuVzNneXdIdklxRVdMbkdycVZHTTNYVm9teF9ZeWthYV9pN1d0a1oxVUJZSHVCOXM2anFNM1g3d3plNl9WbXR5Q1Rpc0YyLU5WR3NsU282cjZJaGxsd2hQcWI1LVdDQQ?oc=5",
         "source": "Sky Sports",
-        "published": "Wed, 09 Dec 2026 00:17:56 GMT"
+        "published": "Wed, 09 Dec 2026 23:22:49 GMT"
       },
       {
-        "title": "Pochettino confirms Man Utd transfer stance on Antonio Nusa",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT1VwLUdMbHV1R0dpa3Y4eEVneTYwUWxvclhJVnp5c05kNUlQcGhhUkVSR1ZYV0x2a3l4V0hWcEhtVGYteXdJcmlvWUU4LXNVSFRBY2FFYUF3NEZXZ3lHdWdzeGNrZE9ZLUlsR1RtVnduU2FicmZMSFdLbnNxUUdBUXhxR09tN3lqNV9tMzhYMEkyV1VuX3hyMA?oc=5",
-        "source": "London Evening Standard",
-        "published": "Wed, 09 Dec 2026 09:40:26 GMT"
-      }
-    ],
-    "rm": [
-      {
-        "title": "Transfer Rumors: Man Utd’s Vinicius Jr Move; Real Madrid Hatch Olise Plan",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORGxxbS1rdVJxUk5PMEZaOVF0RFJ0MjhCUGpTYlhkR3pDUXJrSG5LRVJ0ZkhvNHhxY29Ub2p6ZzhyYU9YNm1nckxseVo4YktidXZZOVQ4cjV3TU01Tjk2cC16NVE3YmxSelJ5eFFsVGwtakZYY1ljTzZBdTVHanhGZU15dGtubEtLLVRxOQ?oc=5",
+        "title": "Mauricio Pochettino Sent Transfer Warning by Man Utd Legend Sir Alex Ferguson",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONlp1QmNZNElWNU5lSlVVVV84S21HUlJYOFppd1B4RkxOdEZ1b3l6OTFoYm01TFBhdDNXR3p0clZLRW5RdHhDaDdPOVlsalN1b3lUVjhYckVYeWZHRW1meFd0ZVBxcktLS0hLdUhsTUlyV19rRnp1Rkw4NU1tdXBiRzdMWEdkNzFCLWNISmtFRUhKWXBkUFhtSFF0Yw?oc=5",
         "source": "Sports Illustrated",
-        "published": "Wed, 09 Dec 2026 00:05:00 GMT"
+        "published": "Wed, 09 Dec 2026 21:00:01 GMT"
       },
       {
-        "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJIazFYVTlRZ2NySm4yRW96Rjg2OEs3MW03ajMyVC1fUE5Vd3pnSUYyenBnRFZzM0ZMSXVIRUtGbFVtSHJlMjlxQlJZWjZzdW5TWnYycm5yMjQ3NmlHMkp5SmR4dDJ0WnBmbjRpd2x3SVFyQmZnRXFmT3pCblpPRGFxTzVtdU1Hd3dTb0V2SVoxVkpuanRheXJZWVAyZURDNENpU3VPWQ?oc=5",
-        "source": "ESPN",
-        "published": "Tue, 08 Dec 2026 22:29:00 GMT"
-      },
-      {
-        "title": "Transfer news LIVE: De Bruyne wants January exit, Man Utd & AC Milan eye Udogie",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNzFobzUxNzhBbzdLX0dnVXNRelVhalAwamFhdWJ6SUxBeGVoa2l4UHp5M3dDWWtXLUZhbmdzUHFOQ2ZEX056TFBEUE9nT1dGQUdET21meHhiMHUteVVWS1pxTWo5ZFhDZEpUbGNsdXJOWkQ1OG9WYW0zWFdybVcxZV96TjY0X3ZvSXE3RUFyRHMxRWZmWFFoZktBYjZ4TXdyaXZWdGJzTkZTYmxOd2Q4aEFjajVvNVYtS2t5SWFpY0QwX0h6NkdhVDNrWEZYQQ?oc=5",
-        "source": "Transfermarkt",
-        "published": "Wed, 09 Dec 2026 12:47:12 GMT"
-      },
-      {
-        "title": "Cristiano Ronaldo’s retirement plans could be linked to son’s next career move as Al-Nassr vs Real Madrid t...",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNMGl3ejVJSDdyOTJNWWxocksxclJuRWd2TEhCc0RramZXQVFfWUNtUktyeHpMbXJxT0k3dnc0VU51N01UdVdabWFydzhxalJJLVRRdVI5Q0dUUFFLY2NzRzVaTFFSN1lCazI3SHE3TjFfeU5pOVZWYV9QUnFTaHlUc1BFUWJkb1U2MmR6Y3Jkc2VpSE14YWZDS05EdlRYYXktUDJld09mNy11Y3daVVN6TVpEQmRva0FCVUM4cUY1WEpLYkt0Q0x1a2FrVmZFTWVVNWFHWnc0MmpVa25NWm92NkItMll5dVphZG1HNkJMUlBzbU3SAfcBQVVfeXFMTmtNcVZKdEdlWmQ2MkNLVWc5U0tHX0RZaXg2ekVza1B3VC0yZU5ubV9ucDVhVmhMUDFwUzVPMEplVm5ZZThTZmU1b3ZPOUdicFVXTHhfRFMzNWZZaG9icFZSNkJ6LU5xR0FJQVdxSzZDMEFabFlVZXRiLTlJZEhlbVBVSFl2cVF0X0JTTWNRTW5LaEhvanJOQ2tPTFFmSVRaSUlWWU53S0F3SC1UVndVSGlOWmZYS3ZKOUhSdlBuMU14V1hOQXhoajJ2c01iZnIxYjFHSk04SUgwem5YRkpRX1pCLXJ6eG1oRFlFN0sxWDJ4Y1otSjNnVQ?oc=5",
-        "source": "World Soccer Talk",
-        "published": "Mon, 07 Dec 2026 17:07:45 GMT"
-      },
-      {
-        "title": "Real Madrid make their move! Los Blancos open formal talks with Manchester United over January transfer of teenage sensation JJ Gabriel",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVUp6LXNxUjhua1NFRFlRaGJrZFk2WUhrcXJ6UmJYTGFncWZaRm82U0xwWWU3LTVVVGNXR3VtTm5iaDVxaEpiVzc1QVRpT2taTUM5d1RGNkJTa3dqMzZmTVpoOHlLQkhhZV9KWWl6Z2NaZnl6NkZsWkxlRWFZWTV3RWxHWUdtQ09NWE8zQU1qN3EzRGVyc1MyWThGbG4yUGZFVzVKZ3I5bnptbGxzaE1IU3pLbUZPLWhfREVyTVhyU2VzZDRHVEE?oc=5",
-        "source": "Goal.com",
-        "published": "Mon, 07 Dec 2026 18:39:11 GMT"
+        "title": "Pochettino's transfer chat with Sir Alex",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU1NwYU1hSjgwUFhwbmItU2VwRE9mSHdoakdIUmhwZThMY191WkRxUnlUWUVLMVZ2akVzZkVGdmV2UVJJbU9oQ3drcHZUUnc5ckRFelVmMGxmRUJhZlFTZTktVlJ2STJQaWJCMDM4R2JYeU5NRlpjMXR1TWRuQ210eXl4M2pKWk45TV8tRldZZmk?oc=5",
+        "source": "Manchester United Website",
+        "published": "Tue, 08 Dec 2026 19:34:41 GMT"
       }
     ],
+    "rm": [],
     "fcb": [
       {
         "title": "HERE WE GO? Bayern Munich unsure of winter transfer plans according to Fabrizio Romano",
@@ -1614,54 +1583,54 @@
         "published": "Mon, 07 Dec 2026 22:40:00 GMT"
       },
       {
-        "title": "Transfer news LIVE: De Bruyne wants January exit, Man Utd & AC Milan eye Udogie",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNzFobzUxNzhBbzdLX0dnVXNRelVhalAwamFhdWJ6SUxBeGVoa2l4UHp5M3dDWWtXLUZhbmdzUHFOQ2ZEX056TFBEUE9nT1dGQUdET21meHhiMHUteVVWS1pxTWo5ZFhDZEpUbGNsdXJOWkQ1OG9WYW0zWFdybVcxZV96TjY0X3ZvSXE3RUFyRHMxRWZmWFFoZktBYjZ4TXdyaXZWdGJzTkZTYmxOd2Q4aEFjajVvNVYtS2t5SWFpY0QwX0h6NkdhVDNrWEZYQQ?oc=5",
+        "title": "Bayern Munich’s transfer strategy could hinge on Champions League results",
+        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZXR0ZlJScUJSS29GQVVqak4xajVKaWxjX3M2X1JsZnIyVnBhaDluU3BLY2VmU0xJQnJHVlpvX1U2RXl3RlMtUzExT050bUdfT0JJODJxN0M5M2xJUjgxajY2M3ZEemtsdThMSU9GTjlLb3p1SUxQQmI3V002T2RQYkZGV1I0NGxaZTctUk9OXzZuSWxqUnhJRHVTZ2xDYkhZTlc4QWZFNTRtX3o4Mkw1OEJvTzRuU01qZDJHSFg2dzZ4eGJCalhXTkN5bWxWcVh0QThlUEpIbWJ0RmstMEoyNWxNcmcwQUxCU3JoOUJEYkItel8t?oc=5",
+        "source": "Bavarian Football Works",
+        "published": "Tue, 08 Dec 2026 03:00:00 GMT"
+      },
+      {
+        "title": "Transfer news LIVE: Liverpool want Eduardo Pape as Bayern Munich consider Phil Foden",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOclNTc0hzWERHMWYzZnFxT1hQRHFZT1dsbzRFTjFVNk5BN2FQMnZwSHp2dV9WRGMyajhpQTBFemFmcmF6cmNTX1hiaXB6S2cwbTZDYnd4M25WRlNVWlFaTzRRbnJWS2F0SGVTU0JFQlVTZXRKT2QyUjNtRm9VSDRKTUlOMFN5SDZoT1NZRDNuRnpnQURMT2drYW9FajlCX2N5ODJ2Q0ZZVGVPYXpicFh0MXh2NU9NNjhpSVdwdkZFbGVEZmFH?oc=5",
         "source": "Transfermarkt",
-        "published": "Wed, 09 Dec 2026 12:47:12 GMT"
+        "published": "Tue, 08 Dec 2026 09:15:12 GMT"
       },
       {
-        "title": "Bayern Munich tipped for surprise Man City move after Rio Ngumoha transfer interest",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2FDZXBZSXRjUlBVZ0lxb1FGck1JWVd2UEFBdTdiRGhiZ01GRHVLblZFZnBuSDg2cjdWcF9KUWxyMVVrQzNaYXp0M0hNLUJJbjVsNGpMb2RDNnJCQWNVZy03cmVnNkdSNG1VSlpGanlSYzRFdkdxOFZEYlo4eXRPQkpQTWNtZmVQdFlXa0ZwOWVCM2h6dlM2c2ZLa2NBT3RMVVpSV1NR0gGrAUFVX3lxTFAwS1NxS0VUbHlfOXkwaDZHYllxeFlvUmY5UUlTYzhNbTBNYlhadWF1SUh4NXQ4Y0FTR0gyZ0FCazdwSkNYOVFvMkxLSl9SbGkyczFqMk1KSjVLVzVHb0xWRWktalhCN2wwWDJTS21yYkVkWWdVcVRodzJnN05OUEhPcG1CTEpCUVpiSzl4N2xFcWlMTmdPeTV1QjhueGFPUW1ET0EzRzdKVmEwUQ?oc=5",
-        "source": "Liverpool.com",
-        "published": "Mon, 07 Dec 2026 09:55:58 GMT"
-      },
-      {
-        "title": "England attacker tops Bayern Munich's transfer list after Liverpool knock back Rio Ngumoha enquiry",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUk80LVREQUlSWnhEa0VnbmJSR2g5R25mU0hzY3ZHQjJRVERxdTFGZlJnMk9LWmpCYTM2NlVXVVdadkpESGV1aG1MS2JKQmtmTWhjdUZUNXk5NTNyaTRDVXFvU3J3cWd0cDMtVzNXakxmR2VKRFFQcF9XNzRCVThLbmZGSzkyMks3R0ZKS1RtODFrNkRWN2pNZkRFVnZzeGJOanFxbWJpN3R0U1hILUwwLU9ueF9Gdw?oc=5",
-        "source": "SPORTbible",
-        "published": "Sun, 06 Dec 2026 17:32:04 GMT"
+        "title": "'He went to Wolfsburg' - Duzen reacts to Osimhen's transfer links with Bayern Munich",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXdHXzRkSFdrMHRjcThlWjFhTHlreXFmTGxQTHc0N21WRW42NFpxdm9xTTBSdlZsUmJrQ1VoN1otVUFZdVdIbVMtWTBnQW5CMEEtenozMG9Xb29IVVRValRHUERkOFJzZkRnRk5BUmNhdHBTT1hGUWJJS2tkd0lZc0FyaldsX1ZNdzI1MXcxNWhzZDdvR3QwWG9FUHhOOWtPb1BBQl92NC05ZXg0VVJtSlRn?oc=5",
+        "source": "AllNigeriaSoccer",
+        "published": "Tue, 08 Dec 2026 17:50:23 GMT"
       }
     ],
     "ars": [
       {
-        "title": "Mikel Arteta told to snub Vinicius Junior transfer for £60m star that feels more Arsenal",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbW9DRy1jSi1WenRtc3JOcFdrMnFxbTFKdUxLTFA3LXJ4bVFBT1gyb3gzRXRWc2RVc2xBLXl1TFA1SjViUEtvWWpubXp2QnVSdmw2Z2pkV1BDc01HWUxjZDY1VlU3c0FWWmFDNC1WcTZVY0x0UGZXVzF0Tm9HVDJMMzFfeFMwTTlXYk1JaWtaTEZiWkNMcFJV?oc=5",
-        "source": "talkSPORT",
-        "published": "Tue, 08 Dec 2026 14:36:01 GMT"
+        "title": "‘We Talked’—Mauricio Pochettino Reveals Long-Term Interest in Arsenal Transfer Target",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0QzU0JablQ4NjV6MGpsY1RVQTJFQzAtOGVFemQ5SnFOQWE1eVQ4OE5BUHdVSjJvemRfTEtqcWRma1pYaDJUZnl5ZENoeVdNWlVNUnN5eWdVOU9VMzJlSGFqUjBsZktKdzZTRmNFTmVOTklTY25wXzgzeDJKenEzUEdMRXBvR3FFM0xvRTRibnhrQQ?oc=5",
+        "source": "Sports Illustrated",
+        "published": "Wed, 09 Dec 2026 17:30:00 GMT"
       },
       {
-        "title": "RB Leipzig will sell Arsenal target Antonio Nusa on one condition in January",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVndwZ3pJTklteE0tZjhIS3dKTklIcFh2UEU1VldFQ0MzWWd5MnpWMXdFRTYwUzhPUXRtM2N3Q29NWDVJcGdhYlJCMDBmdUE1Sm9xMEVXNTVaWVkzcU9ISzhMb2NTanBfSHhvb2ZQSEtQSzc2Q1BDX25uUXcwNUNHaWYwS2VYcGFPaTJDMHM4NElhckhvREZQcUJ4VHhSVmRzaFEtdEphSTluT0hhWkJqUNIBtgFBVV95cUxQWDdlQzJPWGNUVWUwMzEwZXBlQ3RBdy1zQkUzVHhRbGt3ZktmSEl3SUlWZEVMMVoybVlFNlZDa1FtV2tQakNKdGU1VHJnejEtdENxck5nVHZxNWRDcFFVNDJkUjZHclZ1RHNuNnhWd3AweExwcFBPVnlIYnMzY01XZWZHTW82UGVGZzY1SmNaclVwb0hOaHVCRC1KWlJ5MVNxTmlDTUEtUW5ZTWMtTXk5azB2SjREQQ?oc=5",
-        "source": "Metro.co.uk",
-        "published": "Tue, 08 Dec 2026 10:36:00 GMT"
-      },
-      {
-        "title": "He Wants to Join: Arsenal Handed Huge Transfer Boost For £90m Star",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zbEtLTVExWHlxUEd3Y2ZJZlRiQ3ExUmQ1R2RtclZEdWJCWS1XRThHQ0gyblRvQzgzVXNHUTVKQUxHT1VEbzRqbTM1LUJlY1FtWkxmNUpwVzdPaEZjS1VkVHVqQzEwN0lLZVRkRWlsUC1fdTg?oc=5",
-        "source": "GiveMeSport",
-        "published": "Tue, 08 Dec 2026 18:16:14 GMT"
-      },
-      {
-        "title": "Mauricio Pochettino reveals Chelsea interest in £83m Arsenal transfer target",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZHFHejBHUFBjbTYzdHlRQXlwRjZFb0J1YWtxbnNCMVhONGFvMkhUcnQ0bF9kV0dXWFpvZ1BDQThSSmJYR2x0M0dzTjJxTmpYV3ZwZnR6dXRLTHZuNENFbjNQdDlta3c1Y01PMEpFN1o3YW1lYk1OZEVwVkhsazhRMl9ESEZpYWNna3Rhc3N3Nk5XRGh6YnhHeFVNUHA2VUVfRHBiaUZHRkhFbWZBaEN1dWNjONIBuAFBVV95cUxNaHR1LS1lZUR1ZzhjVnROb0huS2xTLUJXdGJtVFpwVDNTWDZUSGRLQko3bjFQSU5aQmRlVVFCd2pqVzRaSnlnNllpUTBRb3ZYQTd4UWFFU0tiMnltMmNaZzZNTnJNMnBkWXFQbWthajQ1TnpDZWE5XzJDVk5qMGxsMEIxYVdaZm1lUVNaakR0RDBkcG5SRUswcFhsQkVYbWJmNk9HRHJCRF9aVWdMdjVORHFaTC16a0pq?oc=5",
-        "source": "Metro.co.uk",
-        "published": "Tue, 08 Dec 2026 21:13:00 GMT"
+        "title": "Fabrizio Romano reveals Man Utd chances of hijacking Arsenal to sign Antonio Nusa in January",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdHNUdWpjNl9jYlI0ZXlZQVFaaDNzYk8yU0Vpa3poS2VyQTlDRmUweVRZbGxfMnVVZUZzRW5tV1AtTmRYMEhuOFlzUW5pQ2ZUdEM3TjVLQzRGcUtRUTdqSFFXRE1rdC1lMlRUT0RyWkRCVnJlWlFoT1I0bnJOTC04aE1mWm5OWThWWXQ1aHNTaXEwaTdEbGY0UGVoQlNKZ254V0kxOTV2V3lXdW1v?oc=5",
+        "source": "Football365",
+        "published": "Wed, 09 Dec 2026 14:52:45 GMT"
       },
       {
         "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWjJIazFYVTlRZ2NySm4yRW96Rjg2OEs3MW03ajMyVC1fUE5Vd3pnSUYyenBnRFZzM0ZMSXVIRUtGbFVtSHJlMjlxQlJZWjZzdW5TWnYycm5yMjQ3NmlHMkp5SmR4dDJ0WnBmbjRpd2x3SVFyQmZnRXFmT3pCblpPRGFxTzVtdU1Hd3dTb0V2SVoxVkpuanRheXJZWVAyZURDNENpU3VPWQ?oc=5",
         "source": "ESPN",
         "published": "Tue, 08 Dec 2026 22:29:00 GMT"
+      },
+      {
+        "title": "The Shortlist: How Alphadjo Cisse earned Arsenal transfer interest with dazzling start to life at AC Milan",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPakFLcGZ6bDloRnVqNllZTDl5R3JsZGRQN1AtLUFUZkNqLW5aMExqSWNVdDMzel9uSG9wdU9iQ3p1NzBtbTZLUkpydVVaVVdmQTZKbHZGS3ZhN1MtWnhPcHFlVkFObWEyR09KcjZJMmpKTmZDTFc1R24zb1cwTlhxRFhxdWJDS1lybjJFRkJraUYxMVpaQ2ZuTjV0Si1kUFhlSlI5dm0xeFhNV2o5c0JUeHI5YmRIU3Ffcjhkd0RiaHh0ckYxUGZRV0EwQQ?oc=5",
+        "source": "Goal.com",
+        "published": "Wed, 09 Dec 2026 07:00:04 GMT"
+      },
+      {
+        "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRzZxSnE4Qk5Ram9GLVdROU5oZEwzdFlESjVONVpGV2s0OXQwZW1GSTM1ZVhhcmIzeW1lZTJDa284Z19wek96c1hnQ0JlejE3Q3lTeXhHRXdubXNfWlZCLUwwaHhkRjItSTFEVmdscXBZb1A3emxybTU0czR1U080NkpfYjlETTNpQ2FDMURRN0s?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Wed, 09 Dec 2026 23:29:28 GMT"
       }
     ]
   },
