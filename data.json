@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T19:14:05.168974+00:00",
+  "updated": "2026-12-13T08:01:41.413815+00:00",
   "clubs": {
     "utd": {
       "name": "Manchester United",
@@ -1536,134 +1536,10 @@
     }
   },
   "rumors": {
-    "utd": [
-      {
-        "title": "Man United news LIVE: Six transfer targets snubbed as Ollie Watkins 'offered for January'",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNHlYdWJaSUlPVU9SQWlibTg1aUIya0xIMXd3ekpCSmlYUDJZcC1OdGpXbWJ6WnEyTVdjTThIM3dFVV84NlFydkZuMldBd3JYZmFUOG9DQjVlcjd4YTQ0UGZ1S0JnbnV0WUtKZTlPckkwb0FITnNST2VVMmV2ZnIwYmJxUjV5MEp3elR1V294UjRHSWlNSmljeEpDU21KYmFYdWI1TUJPMkFtLTk5U1E?oc=5",
-        "source": "Manchester Evening News",
-        "published": "Sat, 12 Dec 2026 19:00:00 GMT"
-      },
-      {
-        "title": "Man Utd to withdraw from six January deals as Mauricio Pochettino sets new transfer rule",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOODNJUlJSU1E5Vk5WREpvUlRsd1hOd3kxZFI3MlRRMTlkb09fZndkVmJZUVhOV1I4MDdndFV5bzllNzdtV0lqeURFU1ZycklkcGVQN3RHR0Rpcks4UnJ5UC10bE5wVHhGRkllT3lMdXdiMTM5Ti1zRWNXdzI3MWhNZGdjSmgzeXZvejEtQ0lUM0o1ejFt0gGaAUFVX3lxTE9tNEpoOEJIb1l6aElLaEN2XzdjS1Q1UEZHR3BJVl9tSFNCdW1YeVd6aEJMWHR4SGQ1Mlc1UWJjMzRVV1JlTzd2Q1MxaUk1OGI1SENIY0M3LTJfTnpESUtzSU5qdjlDTXFfOTk5ZXg4X0pnSjJENFd0UXM4MXZPbGdoQWdXalhVSVBjMFk0SlJvOTVVVWgwQ3BwSmc?oc=5",
-        "source": "The Mirror",
-        "published": "Sat, 12 Dec 2026 14:56:00 GMT"
-      },
-      {
-        "title": "Mauricio Pochettino Reveals Man Utd’s Main Transfer Focus—Fans Might Not Like It",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcGtlMmxKNjRNbUdoaXFoWnotRzI2UXd1NTE5cU5TMXh0eFdvS29BbXNYSjk4S09FMVkxcC1xR2phbTZiQ3VTS0w3NXU4QW56RjFWMThCUVA3T2N6VmpsbFpNZ0J1SjlJVTRnRGNmRGhtMzRhU2t3cDlFWFZnTERKMzZKWENyYWdzdW95eHpjVGk?oc=5",
-        "source": "Sports Illustrated",
-        "published": "Sat, 12 Dec 2026 16:45:00 GMT"
-      },
-      {
-        "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUXgwWHVCMElRVVZBNnJ2OEdOVGRBc2NJSGpNand6M0h2RFM5WkRaTi11dVF0ZDhBNlM0bkM2QWNlWEFkSmZUang5VzRLSkZQeVN6Z3F6WXE5NjA1Zl9xOTdVTHEyTGVHU0RNemUzemlpUDl0c0NHR2JvVDRSYmdsQXNMV3JfUFE0MnlfN1VCcXJzS1JsUVBna3NiY3c?oc=5",
-        "source": "ESPN",
-        "published": "Thu, 10 Dec 2026 08:05:23 GMT"
-      },
-      {
-        "title": "PSG Make Marcus Rashford January Transfer Decision Ahead Of Return",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd3JWTlhsY2lXbU9JdjUzUTJZVm1kcmN0RlhaaDlKandPZzQwbXkyZFZMNzRGNmpfanB4OTZ4aUt1dzAyYVhnRmxYT2U2Y2dGSXZlWEpEeF9KNndodnc1eHM4WkNLallodTlQRjNkMnZYS0p2dUd5TVRfYmluUGhmT0RZME8waVZsWFoyNllDbDcyVU83VUEwMy1ySFpXWnc3YVNWYXFoQU85QTFPNy1pN0pncEFuVVRaNXBRS3NtU056bkNIcE1kbnBOVTdtSEpoZ3hoanhEZw?oc=5",
-        "source": "roundtable.io",
-        "published": "Sat, 12 Dec 2026 15:05:14 GMT"
-      }
-    ],
-    "rm": [
-      {
-        "title": "Transfer Rumors: Real Madrid Move for Szoboszlai; Ronaldo Gutted by Barcelona",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMExPLW4tUG9rOHBFUzg4akRsMWpETFFSYms0U1Q3dDJrY0pjaHhzcmFpdUVUMVB2aWVVSlZuZVFTc3A4R2oxRjZ6LUlOYm4ySEloSzQ0cUhibEI1OTlTaW1ZbXZhTkhxcjNmbjlCMHNiQmlDQ0hIcXZ1dHVqbVBWN3FLbjdHTEFkVGVtLWhPeE5ZQWxEdlpF?oc=5",
-        "source": "Sports Illustrated",
-        "published": "Thu, 10 Dec 2026 00:05:00 GMT"
-      },
-      {
-        "title": "Real Madrid defender offered to Chelsea and Manchester United ahead of January transfer window",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTDFxSWxGYnZQazFsbUJ5TmJwT29LcTEzeDRrYkxFRUlROGtSd2xNMzhDaE9xX0xCdGRwTUNGcjNIX2puNEF3Q0Z5aWgwUVpJbGZnREgyU2I5cU55UUlMRTFvRldEUUREcnVnbWNRMzU3ajVOekp1bW8zY0Qtb0d4cm45V1BnZk9Ha29iX3hFblR5amFWQlozTnF2Vzh3OTN0YUFJZDVzVkh5Nlg3OVVJampOazlweDhPbk9ZZjJMdlQ?oc=5",
-        "source": "Madrid Universal",
-        "published": "Sat, 12 Dec 2026 09:03:52 GMT"
-      },
-      {
-        "title": "Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkxjMVpfUjAxS0R5Z1BhRzI1UGw3MGgtTXYxR3BwTXNTYVhMWXZrTXZMMFlRTF9taTBFc2tyOFRuYnFxbXkteFB2Z3ctVlktUVlZeUZBUHZPMW5mQ0Uyc3NZc25CWTJjby1pamRFSXlwWGE1b0YtSzFIeTBieURNY1ItdW9ibXk5cmFOSWprTXV0LWIxWWx1UnNiTEh1VmNxa004UEFB?oc=5",
-        "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 20:42:00 GMT"
-      },
-      {
-        "title": "Trent Alexander-Arnold: Jose Mourinho reaches decision on selling Real Madrid flop to Liverpool in January",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeVliazd2aHhjTF9zc0cxalhaOGM4UWpXZE9rQnl2NjExYUhDRTRQbzU4b0prQXA2T1ZqODZwb1ZYSklKN2Nhakh2bE5HWU1qMGxQSlpvTUhZNnluT2JTNmZna2pERmJNTGhKS3NWSHVQZWpmTlU2SWQycVVieXp3MTVLWEdrUnlsTWVfMmk2V19ESkRrS1J1ZGNDTG1LcEZheDFNcXlXSnVLeU0wSEFROFdyd3J4UQ?oc=5",
-        "source": "TEAMtalk",
-        "published": "Fri, 11 Dec 2026 20:09:59 GMT"
-      },
-      {
-        "title": "Vinicius Junior makes major Real Madrid exit decision",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWYjY0WDZkSEwzSHhxUWZ1Tjd5Q1VweXpmcFhpQVA5X1YxUE12V3VlbUtxdEJzU3VPVlA4?oc=5",
-        "source": "Howl.Link",
-        "published": "Fri, 11 Dec 2026 15:25:00 GMT"
-      }
-    ],
-    "fcb": [
-      {
-        "title": "Report: Bayern Munich starts preparing for potential January transfers",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc1JHbXBiQnd1TUc4Z1A0SDREU3N1czR2bHRHVEFWV2U0cDhrMWx5X3dLQVlYRXNzdm1ZYzh3SmozWkVVNGpQU1l5cHpzcnRXWmFQSlc2eHhpeXNtcGxXeTBFT0w0NzFKdVJHSnNFWm9NTE9vUlljUlV3YmpDcFBnRjRJNTM4RGF4eU5hVGRUSDFZLUZzSFNWaVhibTU5YkVPMk16LXo4eFRRUzd0b1l1NXpac1V0M2drb3FwVnl6SjAtYkZ6bVVnd1hTUzNTZm9XbG93Q3JuaHhzMzNJalpSRzZn?oc=5",
-        "source": "Bavarian Football Works",
-        "published": "Sat, 12 Dec 2026 14:45:00 GMT"
-      },
-      {
-        "title": "Manchester United and Bayern Munich target striker with €100M price tag",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0wQlBTQUszODdhWmhFc3o4SFBhQnk2NkNxVmRIR2lZYkJvVGNJMkJxd1NLUzBqNzdoR0Zr?oc=5",
-        "source": "Howl.Link",
-        "published": "Fri, 11 Dec 2026 00:57:39 GMT"
-      },
-      {
-        "title": "Arne Slot claims Luis Diaz 'refused' to play for Liverpool before Bayern Munich transfer",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcjJMT3RaeW5DWWpOMUlRaE1YNzBZV09vb2otQWRzZDRBQzd6dV9pT0pTNEdMTWh5S3h1NXlfOTVwSDhYLTBFRXZ4ZjU1WG1KUjdYbDNjTnl0ekR3VGZ4SXpGdmRjTGFwc01LS1V3UFlPcVhEa2JuaDBReGlXM3BMQlR5Q2VBWFlhdlhZanpncmpvdw?oc=5",
-        "source": "Liverpool.com",
-        "published": "Sat, 12 Dec 2026 07:48:33 GMT"
-      },
-      {
-        "title": "\"I know it's Bayern\": Bayern reportedly working on major surprise transfer",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ180VjZzYXRYUXF1WU5JaFl3cmh5bkl5WDFlUTMtcm9ZY1k3QlRKRmpCbWpoMHMyT0hmSTR4ZG94c2Y2amNFbTFvampZUDFYQ1FPSU4xei1RRFA3dG1MbmlmdlRIRDZVeExQSjJEUWVVM1Z6eWowQjg2UXJSYmp5NGVUamh4RW44Z2MzU3lrYmc2ZTlMWUxxS1ZSbmJ0WEhORlBvZkZfNjBKcTFRUElSbHR3WjY?oc=5",
-        "source": "Goal.com",
-        "published": "Fri, 11 Dec 2026 07:32:41 GMT"
-      },
-      {
-        "title": "Bayern Munich, Borussia Dortmund eyeing Brazilian striker",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ2k3dlZHbTRZdWNtb21yRU0zd0RQYVlPYTBuNGw5T2J5bmdjZVROMXBGNWtLRFc2VWRweHlEcm5wZEJOR3VpV1BqdGZ0TkljSC02SjRKeTRabHVxRzJ0U1FlT09QVV9Ma3REcjlXbjA4R3Z4SGF0SWwtMkZzZHF2VnBNVmRSQUhDYmxPUVMwWExsR29FempzX0t0eVA3aDRCZFRsVG8xbWVxMG1RczI5MnNaRmhMd1hO?oc=5",
-        "source": "Bavarian Football Works",
-        "published": "Sat, 12 Dec 2026 00:15:00 GMT"
-      }
-    ],
-    "ars": [
-      {
-        "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkI5MksxNWJqNFlsRS1uTG1RWHVHVFVnTzQxdWp3U3UwY1ZoUkozNzYxOHN3Q0w1SW90SFZyX1hnMWFjMDV3a09YNW1qWExkODJsdmxxUWx1My1Ia1NwWTNuMkRJZzVmUzFacUpnWjFxU3ppMl8zNUUyLUs1WE5qX3JBbDJ3ZDF6TkF1aEFSYlZrMktITVNRQUd0anVJUXdqSXpJc3Y1STNJTGlEb1ZGTlFQcVFKUnZuMG5QdmF0Unp6OFJ2RHFINWQ4cWpmV2g2MzR0eA?oc=5",
-        "source": "Sky Sports",
-        "published": "Fri, 11 Dec 2026 09:04:02 GMT"
-      },
-      {
-        "title": "Arsenal transfer: Club react to second Gunners bid for Brazilian in Rayan repeat",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSTVpbEl5MHlfd0NvWTM2ZGRESS1GWFhXTlhIMlhWWUNkWDBBOUhqZ253UE9GcFBBVjF3OFRPdm1nb1NhVmc3dUFMSzl5N053WGtpOUFCWlB4MVVsYTY4dWFha1RjSDFwRERtbmJ1SmRNQktxMnpMNDgwX251alFFUWhaLWZlX3FMSjM2Qm9fa2p3RlRncmRrRjF6Ym1UYzU1XzJfdm5pYUYzWk5pczlubkV3?oc=5",
-        "source": "Football365",
-        "published": "Sat, 12 Dec 2026 02:20:26 GMT"
-      },
-      {
-        "title": "Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUkxjMVpfUjAxS0R5Z1BhRzI1UGw3MGgtTXYxR3BwTXNTYVhMWXZrTXZMMFlRTF9taTBFc2tyOFRuYnFxbXkteFB2Z3ctVlktUVlZeUZBUHZPMW5mQ0Uyc3NZc25CWTJjby1pamRFSXlwWGE1b0YtSzFIeTBieURNY1ItdW9ibXk5cmFOSWprTXV0LWIxWWx1UnNiTEh1VmNxa004UEFB?oc=5",
-        "source": "ESPN",
-        "published": "Fri, 11 Dec 2026 20:42:00 GMT"
-      },
-      {
-        "title": "Transfer rumors, news: AC Milan looking at Leipzig's Raum to improve defense",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOXzlOazhtNnltRTllVEJHZFlOS0pOMG9oTTdhRDJ5aDI1Vlp0S1FwSHdiNmhqYlo3dzNka0VJbFA0Y1lNN0JMNlE1bVAtcVpFUzVYRmxzRWFEc2pwRVpWQWlRWi1zZ0JFY1F1TndRVHRyWWktNWVfVmdmU3poS2xzM2lLZVBYVTNaQ3ExVDNlUmFjNFVBWEpHM1NBSkZyVkZRb3cxZFJmLWZsRnZi?oc=5",
-        "source": "ESPN",
-        "published": "Thu, 10 Dec 2026 21:55:00 GMT"
-      },
-      {
-        "title": "Football gossip: Maguire, Martinez, Shaw, Raum, Ait-Nouri, Mitchell, Vinicius Jr, Ugochukwu",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94RVhwVXdDRk1jUWlfX3RKT0tKbUhMc2pZZWhXd3AyU2gzdUViV1JfZXZkbTdJRWROX1E4WFBRTkJjX2RjNFJqV0ozZFU0SVUwbTNOMy1JTzM3NFFmU3lsN3dubUFKbmxp?oc=5",
-        "source": "BBC",
-        "published": "Wed, 09 Dec 2026 22:40:46 GMT"
-      }
-    ]
+    "utd": [],
+    "rm": [],
+    "fcb": [],
+    "ars": []
   },
   "upcoming": []
 }
