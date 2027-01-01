@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:46:10.837967+00:00",
+  "updated": "2027-01-01T16:59:37.694469+00:00",
   "clubs": {
     "utd": {
       "name": "Manchester United",
@@ -1536,13 +1536,56 @@
     }
   },
   "rumors": {
-    "utd": [],
+    "utd": [
+      {
+        "title": "Transfer news LIVE: Man Utd strike agreement, Liverpool face Ngumoha fight, Arsenal latest",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0VtMUlwSzh1V2RackR2MTRZb19DLW9sVFFOVmNxMkNRMmlPQnQweE1GeFhFVnduSkFqdEtZMGE1WDZuWG1aLWJIcmhzb01VTHBSdnpzZm5oSnJ0T1B5eEtjbUxIUFVFejhHN3U2aGJjamhYMDMwbFR5aTNZbTJQeWxBMTQ5cEtpb1RBdFJmaThGNFJlYzY0?oc=5",
+        "source": "The Mirror",
+        "published": "Fri, 01 Jan 2027 16:34:36 GMT"
+      },
+      {
+        "title": "Myles Lewis-Skelly reaches decision on joining Man Utd from Arsenal in January",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWEJlV0NRNnFSVnNOWGx2ZEc3cW9pT0ZkNDdLdHFwTWk2RFFFTXpMblJkc1ZFbk9LN1hUSHBIaVktWnFPUzkwU09BYXU4VnhHTUpNUTcyOW1nWWJfb3BOSnBxcnZrTm8wTmZuc01XRkNRNnVZSGZrcVg0U0tlWXpoalZieVptS3J0dFdpUDl3T3U5MDNLN2YtLTVkcndmdw?oc=5",
+        "source": "Football365",
+        "published": "Fri, 01 Jan 2027 14:08:30 GMT"
+      },
+      {
+        "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2lrMExwcEw0U3hQNVJYWjlwRUV5SzI3dXNjVVM5RUJjbEJVdWJMU3RRZWhzazRrbWhDRk8xRkZVa0NOSHA3dlVBeVFmRDdka3FiT2lLbUM4VlltLVBseXdqNWNuMk9rUk5VcUVfRTFiUnhhQkMwTmw5U3hLaVd4RzVLb1J0anIyTjBDalNRbXR5YVZfaDJqMXJGMU92Tmtibm1uMkZWRFk0bXV2N1FBay1pTQ?oc=5",
+        "source": "ESPN",
+        "published": "Fri, 01 Jan 2027 09:00:00 GMT"
+      },
+      {
+        "title": "Man United transfer news LIVE: £132m double deal, John Stones latest, Amad twist",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORXlGVG40Q05TSTVlYkRsNEs2MVpIaUpCLWJHQlc4RGJhdnRWOVBETFFHS0xEUjlFaTlucjVfVGI1alFXeUVOR004a3lDR0k1aUEwcUpqRlRua1Zqa3Vpc0VEUUI4WlJ6cmd1SWx0UlVkMi01eGJ6ZThONmNnU2lDR01DSGo4bVozOTZDN3lWN1c3d2ZwRXZSVnp6MlpZN3MyM2duZWVyOGJmS2M?oc=5",
+        "source": "Manchester Evening News",
+        "published": "Fri, 01 Jan 2027 16:30:00 GMT"
+      },
+      {
+        "title": "Transfer news LIVE: Arsenal get Nusa update, Paz move; Man Utd deal",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHdZa0FwMXNiRGNxaUh6TEwwSHVtTnJGRWVoRFFEUGhHRVFrdmlhNzczTzJ1dVRtZ0t4T19EMkxNM2J5LU5kVk5qMGtJdzhxaHFzM0hNTlVQcFNsZWtmU1lLeWF1eHdrSFRiNldkY2R4UUhjSDlHSmNRYjB3a3JjUldTbWpwWHJSbmpSS1IxbmJaTm9ua2V6aWxNRWZtR3dGd0IySl82ODE3eWJkcmFsSTBabG5Md1F6OUNGblBzTDI2WE54ZEp1eTdiOGw?oc=5",
+        "source": "London Evening Standard",
+        "published": "Fri, 01 Jan 2027 08:31:06 GMT"
+      }
+    ],
     "rm": [
       {
+        "title": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iMTBvSXVDbGM1RE43cnVYRThQX2ZzSGZvX3ZOa043VzgtTTZlZVpKbFVOVmI1U1R1ZW80cDFQbHVUNWJuZHhLeGUxODlvMWpwQkxENFQ5V21oLUFpdUJCS2kyQUNCVjli?oc=5",
+        "source": "BBC",
+        "published": "Thu, 31 Dec 2026 16:28:02 GMT"
+      },
+      {
+        "title": "Transfer Rumors: Arsenal Rival Chelsea for Scott; Real Madrid’s Vitinha Approach",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYUFXWVJ3bDlvdFlfZjMwODJPZjJLQVRuZFJkVFkwTFNPR25sdWlsZnd4Ymh6TEhsNEpYT2l1WGhLelBLT2pEQ2RYRlNKT0ZjSnVrb1RxN0Y2ZU9RUExVZzVlVV8xYkYzRmhaVjg5Y24wZVVVQ1I0SmJKejFpOENuVGRrNVdnNWc3RC1j?oc=5",
+        "source": "Sports Illustrated",
+        "published": "Fri, 01 Jan 2027 00:05:00 GMT"
+      },
+      {
         "title": "JJ Gabriel transfer news: Real Madrid agree deal with Manchester United to sign 16-year-old starlet",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOEhfMFhrUGJKaFdVbmVDcDRfenlTblVIZnY1djZrOTUya1hHZEk0eHJ0RUtXVE10cFdZZVh0ZkJ2aDNwYjRGWHFqZE4xYTc5TmdaQzVqUm8wZEtGcnkzRGV5WHpNb2hOYVZ6MlRwNllXOGNqbXpNdURYUHo4Y3VpSTFPbW1aZDF4dW1pZHFFSWhCOXIyRWFpcUtaUldrcVkwQi1NV1p1TzV0VHA5d09tRDYxNFVHcW1kTnF2V212TzAxdmxJbThtVXA2RFhJbE5lYlc2b0NhS3BYOV9GTkcwcQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWFZfcXFrM0lhaXpfeEhQMjg3a3FvVVpBSmJxbG9PTmhLT0N4REdhT1JEaW9pS2NDcWo4WEVBdDBlQk1xWmo4MzBQc3RmeHRLdHFqTWZZRWNkcTdYX0gwbGl3VHBLa3Y2SWdnMjNVOERLTDdVMllYZXRHR2JEZXA2YXp0SWdLejVFWmZ4N3owX2FHY28tNFl3LXkzVFJoeG5nN0xlODQtZDc4QWpvNkQtdEJLNnNRMkotbi1RdVpJeWJKUVl3bEtGMTFaQmlfazVsTHRncTFqd2NreGNxWUIwQw?oc=5",
         "source": "Sky Sports",
-        "published": "Thu, 31 Dec 2026 21:28:16 GMT"
+        "published": "Fri, 01 Jan 2027 10:13:33 GMT"
       },
       {
         "title": "Real Madrid Decide Vinicius Junior Future As Man Utd ‘Join’ Transfer Race",
@@ -1551,55 +1594,74 @@
         "published": "Wed, 30 Dec 2026 16:30:00 GMT"
       },
       {
-        "title": "Man Utd to bank ‘significant’ transfer fee as JJ Gabriel deal agreed",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS3NsZG83SGZ3akNIQkE1WGFZdU42NTNLUGM0Vjd4VndGU1hMcnoxSjZaR1BRV2xFRkx6eWJubllIcjV0VmxxWWdBR3hMWlkyUWh3cmF3Nm9NeDJfSHpNblJLZmdYeGVFWVRRQ09pMnR5dnE3Yk1kM29iWDViTEtlRzgtMF9QMThEcTZDSGlZMVo3NG0xLXBCeDRtVEg3XzVM?oc=5",
-        "source": "London Evening Standard",
-        "published": "Fri, 01 Jan 2027 00:12:27 GMT"
-      },
-      {
-        "title": "Real Madrid turn down free transfer opportunity for versatile Liverpool defender – report",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNemFWam92ZElmS3g0WlJqZmlMcGJNR2ZyU1J1Y2gtaTVQcmN2Z0RCdEpFb1lJZ21iWjN1Mll1S2dVRFZkVHRTT2FPWGIxVWpNRTdQYkVTQWdpVGpsblI5bVE0T3NwMFZ4bEV4WHEzNmh3Y1pRdUQ2VUZ1a3kzQjlSTG42NXdDZFNTMkE?oc=5",
+        "title": "Real Madrid add Brighton defensive talent to their transfer shortlist for 2027 – report",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdUtINnFrX1UtU3hoQm5vSXU2dC05LXBZck1QTjhVY09Na2x5dHR4djBnMWRSWjRkSElUNlh2NGRUT2FjYWRoa2djT1oydEllQnUyQjZrY25Ja0FyblprOEpyVVFGMUI1d3h4THNzaXNKQ1RQemNPN2xRZXdwdGV3emI0MU9wWnUxdTRjcG1tMWw2clpQ?oc=5",
         "source": "Yahoo Sports",
-        "published": "Wed, 30 Dec 2026 08:10:00 GMT"
-      },
-      {
-        "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUVZyMXBUWngtYjQ0SHA3LTlwcjF1MTA2OTc2SmY5RjQzMlMyTmZURV9ZdkJta2NtSE1ZcGNqU0l3cHRWZEV3NlU2Q3J6WHVXN0tVYnZ5LVZORVJWTWpoMXoyLThGQXhwUFptVnBVQUk0NHRrdEpqWk5nSVRRUFl6Q3NockZwenZzRklkajZYQ2V3TjRpa3ZEaEVGZ3VubUhXX2pJ?oc=5",
-        "source": "ESPN",
-        "published": "Sun, 20 Dec 2026 08:00:00 GMT"
+        "published": "Fri, 01 Jan 2027 14:53:00 GMT"
       }
     ],
-    "fcb": [],
+    "fcb": [
+      {
+        "title": "Man Utd ready to ‘fight’ Bayern Munich for spectacular £67m striker signing in January",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaFpSRVBJTnl1TF9NSERkNXAxRVpLb1ZjS0lTNDZ4MjlxRURuQ1BLRGFpU3ZvQ2kxalUzMndlUUpRUzFucm10enRSX3hRV1ZHOVNpN2txdF9wX2U2TVFwWE9LbnhVc2lxMXQyNXl1Yi1VcGY2ZGQ1OHVscGVyc1g2aFcyOWdUZnJ2TmpWbGllSGpIZzhLS1hsMDZHQWJwTHFlNjFvSjZENVZCYUlkRVZBWEZpa19zRkdQYnF1dw?oc=5",
+        "source": "TEAMtalk",
+        "published": "Wed, 30 Dec 2026 08:05:41 GMT"
+      },
+      {
+        "title": "Rio Ngumoha reveals new Liverpool target as Bayern Munich ‘open transfer talks’",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYVZRQWpQd1NndHp5Wm5uVVBVWG9BcDkyNWZPcEM4VTRycEVXVDFWVVpETmM3NVZMcno5dWx0ZVNwU0s2cTJHNzNTOF9FS3JveGpFOFM3ZzNwbmxyNkFTQUZHZDQ4QXo3M2FVY0lhZVBWOEhvSHpDV1RQY2sydHVMSWc5c1ZyN2o3Qkt1TGRR?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Fri, 01 Jan 2027 13:49:49 GMT"
+      },
+      {
+        "title": "Liverpool: Bayern Munich make 'direct contact' to sign Ngumoha as decision reached on sale",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc1dmMEFXNjBUODFmc1BaWVpQV0t4cERXNFdoNjcyZ3JxdmdaczJpbUd5YmVFLVNXR09GZEkzZ0QzdWFKMGl4WEdPWXM1bkx3YUNPeDlwem5wQkt1WTNYTF9Gd3dQLWNMQ0otNWZNSHRBLVdhNjZldUVZUENTbUFHUGZ3VnFCT0kzWkVPeWF2MUVSREtKa1E?oc=5",
+        "source": "TEAMtalk",
+        "published": "Thu, 31 Dec 2026 18:33:54 GMT"
+      },
+      {
+        "title": "Bayern Munich in contact with Liverpool over Rio Ngumoha, but Reds won’t sell",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWl9qS1ZRcTNxS2VNVEhVMmJpR0Nmc0k0cEdHcDlxRnBCejlnaXUzVWxaRWlXelRYVV9KQnpkQ0poX2M3V0JDenE0ZFVXNWtIZW1Xd25xRmk4U2E5eW56N1dLLXZIcExwZ19BVjhReXJDYVplVGwzVkc3OWFKUzVET3laQTVveTRPV25Wenh0eXpfVHJ4QXdHV2EyVGt3RlJ4NS1La0N6VHoxUFhpbEd6a0pKdjhxR0xOc3F2dnNTbXJtS1R1RGJaVWRtSkhvdEJtWkxWRm1vWHdNX1pKMFA2RjYtX2V0SnYxc3E2NXU3LUx6ZFhDTnFn?oc=5",
+        "source": "Bavarian Football Works",
+        "published": "Fri, 01 Jan 2027 14:45:00 GMT"
+      },
+      {
+        "title": "Marcus Rashford to Bayern Munich speculation shut down by Manchester United boss",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxONTB6ZWc4aFpQRm9qTjZXTXEyOHlrT1ZJZFhyZVU2Sm44cVMyRWJCYTBFVnh3SkNYR1NYSl82OWIzczZRdXpaRDBYWFBUU2RGdHNVZEhtMzdaYnItUTJ6UEp6aUsxTHhWRVFtRzZ3Y3E4Vkttbm1jcVRwOUR1aC1vTnFjd1l6SzhsaWQxV3FXcHVTUWh5MmhqejZFamlMQkpYQlRGaEZ4QlhEekpnS3hTdHpXeGNwc0RGcjV1OURraFQ0eWJZa1JpQ19Ocnp5X3Z6aWh6R255RWFfNlB1eEFGbnRIUTgzNmhsNl82NllDcE1LRk1IT2lrMGhMSkFLX3NNTWV6SEh1YzN1N0ZOaFdZUDY0SGI?oc=5",
+        "source": "Bavarian Football Works",
+        "published": "Fri, 01 Jan 2027 12:30:00 GMT"
+      }
+    ],
     "ars": [
       {
-        "title": "Transfer news LIVE: Arsenal want £100m Chelsea target; Man Utd double deal; Liverpool, Tottenham latest",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdG1PTEJPekpqbjZhV0xCVGRGRERLQnh3VkVOTUdPRVloYjN3TWlRc1hLQzFKYTNTR3hTY3RJUFUzUzBJU3Z3RE5qLUt0RjQzRUZ6RTRJVGZsN1FScS11ZkpmRHU3UUpfc0FSWkVhZEpFLXBTMjFiTU9Fa3FMVHJWa0VjejRuSEQyZHFFcGhubGItR1VFN3djTWdSQTdENEpEdHByRW11Nks4ZjdvY2xHZG9mSTFCQVBiWFdVS1hDbGI5enVBUVlpTTNubEpMdw?oc=5",
+        "title": "Transfer news LIVE: Arsenal get Nusa update, Paz move; Man Utd deal",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHdZa0FwMXNiRGNxaUh6TEwwSHVtTnJGRWVoRFFEUGhHRVFrdmlhNzczTzJ1dVRtZ0t4T19EMkxNM2J5LU5kVk5qMGtJdzhxaHFzM0hNTlVQcFNsZWtmU1lLeWF1eHdrSFRiNldkY2R4UUhjSDlHSmNRYjB3a3JjUldTbWpwWHJSbmpSS1IxbmJaTm9ua2V6aWxNRWZtR3dGd0IySl82ODE3eWJkcmFsSTBabG5Md1F6OUNGblBzTDI2WE54ZEp1eTdiOGw?oc=5",
         "source": "London Evening Standard",
-        "published": "Fri, 01 Jan 2027 05:54:37 GMT"
+        "published": "Fri, 01 Jan 2027 08:31:06 GMT"
       },
       {
         "title": "Transfer news LIVE: Man Utd strike agreement, Liverpool face Ngumoha fight, Arsenal latest",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN0VtMUlwSzh1V2RackR2MTRZb19DLW9sVFFOVmNxMkNRMmlPQnQweE1GeFhFVnduSkFqdEtZMGE1WDZuWG1aLWJIcmhzb01VTHBSdnpzZm5oSnJ0T1B5eEtjbUxIUFVFejhHN3U2aGJjamhYMDMwbFR5aTNZbTJQeWxBMTQ5cEtpb1RBdFJmaThGNFJlYzY0?oc=5",
         "source": "The Mirror",
-        "published": "Fri, 01 Jan 2027 08:30:00 GMT"
+        "published": "Fri, 01 Jan 2027 16:34:36 GMT"
       },
       {
-        "title": "Every Premier League club’s top priority in January transfer window",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV0RZa01rSXU5RUtFU2dVbWxocTcydkRNSzNDc21zQnFDZEs0UHJQZ1NWZTZ0eTVmVVNfb1hYUzRhQW1YSGFpbXhfYU84RzVuLV9tYk5sYzJRNHFwMmFPU3JKMk5nSHBzLTh5aHNoSHlSQWVQNkg0LXYwcnVnS2dELWJ0WFZkOHJQN3NpeUVNdGxEelNYaHpoczZvYk5Sb0paVG9OOHkwQURib3dPeTE3azJHNjRuaG1udURYa2FB?oc=5",
-        "source": "The Independent",
-        "published": "Fri, 01 Jan 2027 08:42:00 GMT"
+        "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX2lrMExwcEw0U3hQNVJYWjlwRUV5SzI3dXNjVVM5RUJjbEJVdWJMU3RRZWhzazRrbWhDRk8xRkZVa0NOSHA3dlVBeVFmRDdka3FiT2lLbUM4VlltLVBseXdqNWNuMk9rUk5VcUVfRTFiUnhhQkMwTmw5U3hLaVd4RzVLb1J0anIyTjBDalNRbXR5YVZfaDJqMXJGMU92Tmtibm1uMkZWRFk0bXV2N1FBay1pTQ?oc=5",
+        "source": "ESPN",
+        "published": "Fri, 01 Jan 2027 09:00:00 GMT"
+      },
+      {
+        "title": "The men's footballers who could be on the move in January",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ObTFjSGNWa0NlbzBZeTdXb1RRVi1WM2NkSWlNNGhfZm8wMDRYTi1FVFVGd19GUmU5UXBleHM1SlBGTWpSRWoxd1ZsLVJ4c2lJVmFsZDBXX1AtZUl3bFFMeVRqNlB4TVU0?oc=5",
+        "source": "BBC",
+        "published": "Thu, 31 Dec 2026 19:07:30 GMT"
       },
       {
         "title": "January transfer window 2027: what every Premier League club wants",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMjhpdjhJVFVZUGIzckpHVl8tQ3NxRTI2R1FFamIzdklWQkIwUjB5Q1pKcllNNjJIN1ZpeFpjRE9vZVYzbmVad1pTQWtkOHQyelpyNWZkZi0wWTBXZGZlQjNPTFo2WG1zQnRkQkw1MTNIbnVDU3dhZUZpRnNqbEc0V2ZmSEZRNXpoVDN2LXhDa2ZaZ1VzMlBicEp0Wm11SlpxWDBPczRZakRUM2dVekVmQmJveVg?oc=5",
         "source": "The Guardian",
         "published": "Thu, 31 Dec 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYVFSQXc1OHdxb0V4OXlQX2tYR3FDZFl6c0VjZWs3a09STVZLbWVpcERTLXZlWU03ZWxtU053T0YtY21BRkQ4dzdQcHBZekVoMXpaTWUxMW9OQWFVWk9nWDlELUtXZFBqbEJSUjB2UFdKZC1tUXVTU2FrXzRiU1d5bU9waHJ1N2F6MEo2YkdUMFNPczBsWUNtakVPdTdlaWhmaEdCVg?oc=5",
-        "source": "ESPN",
-        "published": "Wed, 30 Dec 2026 23:03:00 GMT"
       }
     ]
   },
